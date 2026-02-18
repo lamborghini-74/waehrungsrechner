@@ -1,5 +1,6 @@
 import tkinter as tk
 
+
 def umrechnen():
     try:
         # Rechnet Euro in Yen um (Kurs ca. 160)
@@ -20,5 +21,11 @@ btn.pack(pady=10)
 
 ergebnis_label = tk.Label(root, text="Ergebnis erscheint hier")
 ergebnis_label.pack(pady=10)
+
+# --- NEUES FEATURE: Anzeige des Wechselkurses ---
+kurs_label = tk.Label(root, text="Kurs: 1 € = 160.50 JPY")
+kurs_label.config(font=("Arial", 8))
+kurs_label.pack()
+# --- ENDE FEATURE ---
 
 root.mainloop()
